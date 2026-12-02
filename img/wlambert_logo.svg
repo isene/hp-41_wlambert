@@ -1,98 +1,19 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg width="150" height="150" viewBox="0 0 150 150" xmlns="http://www.w3.org/2000/svg">
-  <!-- Background -->
-  <rect x="0" y="0" width="150" height="150" fill="#0f1419"/>
-  
-  <!-- Mathematical graph background -->
-  <g opacity="0.2">
-    <!-- Grid lines -->
-    <g stroke="#374151" stroke-width="0.5">
-      <line x1="20" y1="30" x2="20" y2="100"/>
-      <line x1="40" y1="30" x2="40" y2="100"/>
-      <line x1="60" y1="30" x2="60" y2="100"/>
-      <line x1="80" y1="30" x2="80" y2="100"/>
-      <line x1="100" y1="30" x2="100" y2="100"/>
-      <line x1="120" y1="30" x2="120" y2="100"/>
-      
-      <line x1="20" y1="40" x2="130" y2="40"/>
-      <line x1="20" y1="60" x2="130" y2="60"/>
-      <line x1="20" y1="80" x2="130" y2="80"/>
-      <line x1="20" y1="100" x2="130" y2="100"/>
-    </g>
-  </g>
-  
-  <!-- Axes -->
-  <g stroke="#6b7280" stroke-width="1.5">
-    <line x1="20" y1="100" x2="130" y2="100"/>
-    <line x1="20" y1="30" x2="20" y2="100"/>
-    <path d="M 130,100 L 127,98 M 130,100 L 127,102" stroke="#6b7280" stroke-width="1.5"/>
-    <path d="M 20,30 L 18,33 M 20,30 L 22,33" stroke="#6b7280" stroke-width="1.5"/>
-  </g>
-  
-  <!-- Lambert W function curve -->
-  <path d="M 25,95 Q 35,85 45,75 Q 55,68 65,62 Q 75,57 85,53 Q 95,50 105,47 Q 115,45 125,43" 
-        fill="none" stroke="#3b82f6" stroke-width="2">
-    <animate attributeName="stroke-dasharray" values="0,200;200,0" dur="3s" repeatCount="indefinite"/>
-  </path>
-  
-  <!-- Branch indicators -->
-  <path d="M 25,95 Q 30,92 35,95" fill="none" stroke="#ef4444" stroke-width="1.5" opacity="0.7"/>
-  <text x="30" y="105" font-family="monospace" font-size="4" fill="#ef4444">W₋₁</text>
-  
-  <text x="110" y="40" font-family="monospace" font-size="4" fill="#3b82f6">W₀</text>
-  
-  <!-- HP-41 Calculator -->
-  <g transform="translate(75, 75)">
-    <!-- Calculator body -->
-    <rect x="-25" y="-15" width="50" height="60" rx="4" fill="#2c2c2c" stroke="#444" stroke-width="2" opacity="0.95"/>
-    
-    <!-- LCD Display -->
-    <rect x="-20" y="-10" width="40" height="12" rx="1" fill="#0a4d0a" stroke="#333" stroke-width="0.5"/>
-    <text x="0" y="-2" font-family="monospace" font-size="5" fill="#00ff00" text-anchor="middle">W(x*e^x)=x</text>
-    
-    <!-- Calculation display -->
-    <rect x="-20" y="4" width="40" height="20" fill="#1a1a1a" stroke="#333" stroke-width="0.5" rx="1"/>
-    <g font-family="monospace" font-size="4" fill="#00ff00">
-      <text x="-18" y="10">Input: 2.71828</text>
-      <text x="-18" y="15">W(x): 0.83296</text>
-      <text x="-18" y="20" fill="#fbbf24">→ Converged</text>
-    </g>
-    
-    <!-- Keyboard -->
-    <g fill="#1a1a1a" stroke="#666" stroke-width="0.3">
-      <rect x="-18" y="26" width="8" height="5" rx="0.5"/>
-      <rect x="-8" y="26" width="8" height="5" rx="0.5"/>
-      <rect x="2" y="26" width="8" height="5" rx="0.5"/>
-      <rect x="12" y="26" width="8" height="5" rx="0.5"/>
-      
-      <rect x="-18" y="33" width="8" height="5" rx="0.5"/>
-      <rect x="-8" y="33" width="8" height="5" rx="0.5"/>
-      <rect x="2" y="33" width="8" height="5" rx="0.5"/>
-      <rect x="12" y="33" width="8" height="5" rx="0.5"/>
-    </g>
-    
-    <!-- Key labels -->
-    <g font-family="monospace" font-size="2.5" fill="#fff" text-anchor="middle">
-      <text x="-14" y="29">W</text>
-      <text x="-4" y="29">e^x</text>
-      <text x="6" y="29">ln</text>
-      <text x="16" y="29">×</text>
-    </g>
-  </g>
-  
-  <!-- Mathematical formula -->
-  <g transform="translate(75, 120)" opacity="0.8">
-    <rect x="-35" y="0" width="70" height="12" fill="#1e293b" stroke="#334155" stroke-width="1" rx="1"/>
-    <text x="0" y="8" font-family="serif" font-size="7" fill="#60a5fa" text-anchor="middle" font-style="italic">W(xe^x) = x</text>
-  </g>
-  
-  <!-- Iteration visualization -->
-  <g transform="translate(25, 25)" opacity="0.6">
-    <text x="0" y="0" font-family="monospace" font-size="4" fill="#10b981">Newton-Raphson:</text>
-    <text x="0" y="6" font-family="monospace" font-size="3" fill="#10b981">x₁ = x₀ - f(x₀)/f'(x₀)</text>
-  </g>
-  
-  <!-- Text -->
-  <text x="75" y="138" font-family="monospace" font-size="11" fill="#fff" text-anchor="middle" font-weight="bold">Lambert W</text>
-  <text x="75" y="147" font-family="monospace" font-size="6" fill="#94a3b8" text-anchor="middle">Product Logarithm Function</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1a1a2e"/>
+      <stop offset="100%" stop-color="#0a0a14"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f2b84b"/>
+      <stop offset="100%" stop-color="#b7791f"/>
+    </linearGradient>
+  </defs>
+  <circle cx="128" cy="128" r="120" fill="url(#bg)" stroke="url(#ring)" stroke-width="3"/>
+  <path d="M64 67.0H192M125.0 52V162" stroke="#888" stroke-width="2"/>
+  <polyline points="86.0,155.0 85.4,153.8 84.7,152.6 84.1,151.4 83.4,150.2 82.8,149.0 82.1,147.8 81.5,146.6 80.8,145.4 80.2,144.2 79.5,143.0 78.9,141.8 78.2,140.6 77.6,139.4 77.0,138.2 76.3,137.0 75.7,135.8 75.1,134.6 74.5,133.4 73.9,132.2 73.3,131.0 72.7,129.8 72.2,128.6 71.6,127.4 71.1,126.2 70.6,125.0 70.1,123.8 69.6,122.6 69.2,121.4 68.7,120.2 68.3,119.0 67.9,117.8 67.6,116.6 67.3,115.4 67.0,114.2 66.7,113.0 66.5,111.8 66.4,110.6 66.2,109.4 66.2,108.2 66.1,107.0" fill="none" stroke="#f4ead8" stroke-width="4" stroke-linecap="round"/>
+  <polyline points="66.1,107.0 66.2,105.7 66.3,104.4 66.4,103.1 66.7,101.8 67.0,100.5 67.4,99.2 67.9,97.9 68.5,96.6 69.2,95.3 70.0,94.0 70.9,92.7 72.0,91.4 73.1,90.1 74.4,88.8 75.9,87.5 77.5,86.2 79.2,84.9 81.2,83.6 83.3,82.3 85.5,81.0 88.0,79.7 90.7,78.4 93.6,77.1 96.8,75.8 100.1,74.5 103.8,73.2 107.7,71.9 111.8,70.6 116.3,69.3 121.1,68.0 126.2,66.7 131.7,65.4 137.5,64.1 143.7,62.8 150.2,61.5 157.2,60.2 164.7,58.9 172.6,57.6 180.9,56.3 189.8,55.0" fill="none" stroke="#f2b84b" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="66.1" cy="107.0" r="5" fill="#f2b84b"/>
+  <text x="128" y="210" font-family="monospace" font-size="22" font-weight="bold" fill="url(#ring)" text-anchor="middle" letter-spacing="2">wlambert</text>
+  <text x="128" y="228" font-family="monospace" font-size="8" fill="#888" text-anchor="middle">HP-41 Lambert W function</text>
 </svg>
